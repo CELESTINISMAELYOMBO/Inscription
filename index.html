@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>gestion des inscriptions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <h1>Université de Réveil de Kananga</h1>
+    <h2>Plateforme de gestion des inscriptions des étudiants</h2>
+    <p>Bienvenue sur notre plateforme d'inscription en ligne.</p>
+    <button>S'inscrire</button>
+</body>
+      <!-- Section 1 : Informations Personnelles -->
+      <fieldset>
+        <legend>1. Informations personnelles</legend>
+        <div class="form-group">
+          <label for="nom">Nom :</label>
+          <input type="text" id="nom" name="nom" required placeholder="ex: Dupont">
+        </div>
+
+        <div class="form-group">
+          <label for="prenom">Prénom :</label>
+          <input type="text" id="prenom" name="prenom" required placeholder="ex: Jean">
+        </div>
+
+        <div class="form-group">
+          <label for="date-naissance">Date de naissance :</label>
+          <input type="date" id="date-naissance" name="date_naissance" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Adresse E-mail :</label>
+          <input type="email" id="email" name="email" required placeholder="exemple@domaine.com">
+        </div>
+
+        <div class="form-group">
+          <label for="telephone">Téléphone :</label>
+          <input type="tel" id="telephone" name="telephone" placeholder="+243 ...">
+        </div>
+      </fieldset>
+
+      <!-- Section 2 : Parcours Académique -->
+      <fieldset>
+        <legend>2. Parcours académique</legend>
+
+        <div class="form-group">
+          <label for="option-bac">Option au Baccalauréat / Diplôme :</label>
+          <select id="option-bac" name="option_bac" required>
+            <option value="">-- Sélectionnez une option --</option>
+            <option value="mathematique-physique">Mathématique-Physique</option>
+            <option value="chimie-biologie">Chimie-Biologie</option>
+            <option value="technique-industrielle">Technique Industrielle</option>
+            <option value="pedagogie-generale">Pédagogie Générale</option>
+            <option value="autre">Autre</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="annee-obtention">Année d'obtention du Diplôme :</label>
+          <input type="number" id="annee-obtention" name="annee_obtention" min="2015" max="2026" required placeholder="ex: 2025">
+        </div>
+      </fieldset>
+
+      <!-- Section 3 : Documents requis -->
+      <fieldset>
+        <legend>3. Pièces justificatives</legend>
+
+        <div class="form-group">
+          <label for="diplome-file">Copie du Diplôme / Attestation (PDF ou Image) :</label>
+          <input type="file" id="diplome-file" name="diplome_file" accept=".pdf, .png, .jpg, .jpeg" required>
+        </div>
+
+        <div class="form-group">
+          <label for="photo-file">Photo d'identité :</label>
+          <input type="file" id="photo-file" name="photo_file" accept=".png, .jpg, .jpeg" required>
+        </div>
+      </fieldset>
+
+      <!-- Boutons de validation -->
+      <div class="form-actions">
+        <button type="reset">Réinitialiser</button>
+        <button type="submit">Soumettre la candidature</button>
+      </div>
+
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 - Projet Tutoré L1 Informatique. Tous droits réservés.</p>
+  </footer>
+
+</body>
+</html>

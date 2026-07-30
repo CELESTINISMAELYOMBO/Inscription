@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription - Portails des Étudiants</title>
+    <!-- Lien vers le fichier CSS pour le style -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- En-tête du site -->
+    <header>
+        <div class="logo">
+            <h1>Université LMD</h1>
+            <p>Portail d'inscription des nouveaux étudiants (L1)</p>
+        </div>
+        <!-- Barre de navigation -->
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="filieres.html">Filières</a></li>
+                <li><a href="inscription.html" class="active">Inscription</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenu principal -->
+    <main class="container">
+        <section class="form-section">
+            <h2>Formulaire de Pré-inscription L1</h2>
+            <p>Veuillez remplir soigneusement tous les champs obligatoires (*).</p>
+
+            <!-- Formulaire d'inscription -->
+            <form id="form-inscription" action="#" method="POST" enctype="multipart/form-data">
+                
+                <!-- Bloc 1 : Informations Personnelles -->
+                <fieldset>
+                    <legend>1. État Civil & Identité</legend>
+                    
+                    <div class="form-group">
+                        <label for="nom">Nom * :</label>
+                        <input type="text" id="nom" name="nom" placeholder="Ex: Yombo" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="prenom">Prénom * :</label>
+                        <input type="text" id="prenom" name="prenom" placeholder="Ex: Ismaël" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="date_naissance">Date de naissance * :</label>
+                        <input type="date" id="date_naissance" name="date_naissance" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Genre * :</label>
+                        <div class="radio-group">
+                            <input type="radio" id="masculin" name="genre" value="M" required>
+                            <label for="masculin">Masculin</label>
+                            
+                            <input type="radio" id="feminin" name="genre" value="F">
+                            <label for="feminin">Féminin</label>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <!-- Bloc 2 : Coordonnées -->
+                <fieldset>
+                    <legend>2. Coordonnées de Contact</legend>
+
+                    <div class="form-group">
+                        <label for="email">Adresse Email * :</label>
+                        <input type="email" id="email" name="email" placeholder="etudiant@exemple.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="telephone">Numéro de Téléphone * :</label>
+                        <input type="tel" id="telephone" name="telephone" placeholder="+243..." required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="adresse">Adresse résidentielle :</label>
+                        <textarea id="adresse" name="adresse" rows="3" placeholder="Numéro, Rue, Quartier..."></textarea>
+                    </div>
+                </fieldset>
+
+                <!-- Bloc 3 : Parcours & Choix de la Filière -->
+                <fieldset>
+                    <legend>3. Informations Académiques</legend>
+
+                    <div class="form-group">
+                        <label for="serie_bac">Série du Baccalauréat / DIPLÔME * :</label>
+                        <select id="serie_bac" name="serie_bac" required>
+                            <option value="">-- Sélectionnez votre série --</option>
+                            <option value="math_physique">Mathématiques & Physique</option>
+                            <option value="chimie_biologie">Chimie & Biologie</option>
+                            <option value="technique">Technique / Industrielle</option>
+                            <option value="litteraire">Littéraire / Sciences Humaines</option>
+                            <option value="autre">Autre</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="annee_bac">Année d'obtention * :</label>
+                        <input type="number" id="annee_bac" name="annee_bac" min="2015" max="2026" placeholder="2025" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="filiere">Filière souhaitée (L1) * :</label>
+                        <select id="filiere" name="filiere" required>
+                            <option value="">-- Choix de la mention --</option>
+                            <option value="info">Informatique (Génie Logiciel / LMD)</option>
+                            <option value="math">Mathématiques Applicatives</option>
+                            <option value="reseaux">Réseaux & Télécommunications</option>
+                        </select>
+                    </div>
+                </fieldset>
+
+                <!-- Bloc 4 : Pièces Justificatives -->
+                <fieldset>
+                    <legend>4. Documents à joindre (PDF ou Image)</legend>
+
+                    <div class="form-group">
+                        <label for="diplome_bac">Copie du Diplôme / Attestation * :</label>
+                        <input type="file" id="diplome_bac" name="diplome_bac" accept=".pdf, .jpg, .jpeg, .png" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="piece_identite">Pièce d'identité (Carte/Passeport) * :</label>
+                        <input type="file" id="piece_identite" name="piece_identite" accept=".pdf, .jpg, .jpeg, .png" required>
+                    </div>
+                </fieldset>
+
+                <!-- Boutons d'action -->
+                <div class="form-actions">
+                    <button type="reset" class="btn btn-secondary">Réinitialiser</button>
+                    <button type="submit" class="btn btn-primary">Valider mon inscription</button>
+                </div>
+
+            </form>
+        </section>
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>&copy; 2026 Université - Projet Tutoré L1 Informatique. Tous droits réservés.</p>
+    </footer>
+
+    <!-- Script JavaScript externe -->
+    <script src="js/main.js"></script>
+</body>
+</html>
